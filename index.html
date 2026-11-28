@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d35">
+  <meta name="description" content="CARITAS SECONDARY SCHOOL attendance management portal.">
+  <title>CARITAS | Attendance Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CARITAS home">
+      <img class="school-logo" src="assets/caritas-logo.jpg" alt="CARITAS Secondary School crest">
+      <span><strong>CARITAS SECONDARY SCHOOL</strong><small>Attendance Management System</small></span>
+    </a>
+    <a class="header-link" href="admin.html">Administrator</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO CARITAS</p>
+      <h1>Smart School Attendance Management</h1>
+      <p class="hero-copy">A central platform for school attendance, designed around secure QR identification and clear attendance records.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="admin.html">Administrator Login</a>
+        <a class="button button-outline" href="#attendance-portals">Explore attendance portals</a>
+      </div>
+    </section>
+
+    <section id="attendance-portals" class="section">
+      <div class="section-heading">
+        <p class="eyebrow dark">QUICK ACCESS</p>
+        <h2>Choose an attendance portal</h2>
+        <p>Use the correct portal for your school role. Access controls will be activated after secure account setup.</p>
+      </div>
+      <div class="portal-grid">
+        <article class="portal-card">
+          <div class="portal-art student-art" aria-hidden="true">
+            <svg viewBox="0 0 96 96"><path d="M9 32 48 14l39 18-39 18L9 32Z" fill="#172b4d"/><path d="M25 42v17c13 11 33 11 46 0V42L48 53 25 42Z" fill="#d7ad54"/><path d="M82 36v24" stroke="#d7ad54" stroke-width="4" stroke-linecap="round"/><circle cx="82" cy="65" r="5" fill="#d7ad54"/><path d="M25 77c4-13 12-20 23-20s19 7 23 20" fill="#345d8d"/></svg>
+          </div>
+          <h3>Student Attendance</h3>
+          <p>Student attendance portal for authorized school use.</p>
+          <a class="button button-primary button-full" href="student-portal.html">Open student portal</a>
+        </article>
+        <article class="portal-card">
+          <div class="portal-art teacher-art" aria-hidden="true">
+            <svg viewBox="0 0 96 96"><rect x="10" y="12" width="76" height="51" rx="7" fill="#e8eef5" stroke="#345d8d" stroke-width="4"/><path d="M20 23h32v27H20Z" fill="#c9d9e8"/><circle cx="66" cy="31" r="9" fill="#d7ad54"/><path d="M52 54c2-12 7-17 14-17s12 5 14 17" fill="#345d8d"/><path d="M38 65v9m20-9v9M27 78h42" stroke="#172b4d" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Staff Attendance</h3>
+          <p>Teacher and non-teaching staff attendance access.</p>
+          <a class="button button-primary button-full" href="staff-portal.html">Open staff portal</a>
+        </article>
+        <article class="portal-card">
+          <div class="portal-art scan-art" aria-hidden="true">
+            <svg viewBox="0 0 96 96"><path d="M16 36V18h18M62 18h18v18M80 60v18H62M34 78H16V60" fill="none" stroke="#345d8d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="31" y="31" width="34" height="34" rx="4" fill="#e8eef5" stroke="#d7ad54" stroke-width="3"/><path d="M39 39h7v7h-7zm12 0h7v7h-7zm-12 12h7v7h-7zm12 0h7v7h-7z" fill="#172b4d"/></svg>
+          </div>
+          <h3>QR Scanning Station</h3>
+          <p>For authorized attendance officers using school scanning devices.</p>
+          <a class="button button-primary button-full" href="scanner.html">Open QR scanner</a>
+        </article>
+        <article class="portal-card">
+          <div class="portal-art admin-art" aria-hidden="true">
+            <svg viewBox="0 0 96 96"><rect x="20" y="42" width="56" height="40" rx="7" fill="#e8eef5" stroke="#345d8d" stroke-width="4"/><path d="M31 42V30c0-23 34-23 34 0v12" fill="none" stroke="#d7ad54" stroke-width="7" stroke-linecap="round"/><circle cx="48" cy="59" r="6" fill="#172b4d"/><path d="M48 65v7" stroke="#172b4d" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Administrator Login</h3>
+          <p>Secure administration interface for approved school administrators.</p>
+          <a class="button button-primary button-full" href="admin.html">Open administrator login</a>
+        </article>
+      </div>
+      <div class="notice"><strong>Important:</strong> These links open the correct portal pages. Actual sign-in, QR validation, attendance saving, parent notifications and reporting require the secure database and server-side services to be configured. Do not enter real passwords or student information until activation is complete.</div>
+    </section>
+  </main>
+  <footer class="site-footer">© 2026 <strong>CARITAS SECONDARY SCHOOL</strong> · Love, Moral &amp; Knowledge.</footer>
+</body>
+</html>
